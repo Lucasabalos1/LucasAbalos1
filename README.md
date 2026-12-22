@@ -10,7 +10,7 @@
 
 ###
 
-<p data-importer="text" align="left">Antes de programar un sistema. quiero entender cómo trabaja el negocio que lo va a usar. De ahí salen mis proyectos: un punto de venta que funciona sin internet, órdenes de reparación que se cargan desde Whatsapp y turnos que se reservan sin que nadie los anote a mano.</p>
+<p data-importer="text" align="left">Antes de programar un sistema, quiero entender cómo trabaja el negocio que lo va a usar. De ahí salen mis proyectos: un punto de venta que funciona sin internet, órdenes de reparación que se cargan desde Whatsapp y turnos que se reservan sin que nadie los anote a mano.</p>
 
 ###
 
