@@ -36,12 +36,7 @@
 `APIs REST`
 
 ### Inteligencia artificial
-<p>
-  <img src="https://cdn.simpleicons.org/claude" height="48" alt="Claude Code" title="Claude Code" />
-  <img src="https://cdn.simpleicons.org/n8n" height="48" alt="n8n" title="n8n" />
-</p>
-
-`Machine Learning` `Redes neuronales recurrentes` `LLMs` `OpenCode`
+`Claude Code` `OpenCode` `n8n` `LLMs` `Machine Learning` `Redes neuronales recurrentes`
 
 ### Gestión, herramientas y QA
 <p>
