@@ -25,9 +25,10 @@
 ## Tecnologías
 
 ### Frontend y diseño
-![Frontend y diseño](https://skillicons.dev/icons?i=react,ts,js,tailwind,astro,html,css,vite,figma)
-
-`Excalidraw`
+<p>
+  <img src="https://skillicons.dev/icons?i=react,ts,js,tailwind,astro,html,css,vite,figma" height="48" alt="React, TypeScript, JavaScript, Tailwind, Astro, HTML, CSS, Vite, Figma" />
+  <img src="https://cdn.simpleicons.org/excalidraw" height="48" alt="Excalidraw" title="Excalidraw" />
+</p>
 
 ### Backend y bases de datos
 ![Backend y bases de datos](https://skillicons.dev/icons?i=py,flask,java,cs,dotnet,postgres,sqlite,mongodb,docker)
@@ -35,7 +36,19 @@
 `APIs REST`
 
 ### Inteligencia artificial
-`Machine Learning` `Redes neuronales recurrentes` `LLMs` `Claude Code` `OpenCode` `n8n`
+<p>
+  <img src="https://cdn.simpleicons.org/claude" height="48" alt="Claude Code" title="Claude Code" />
+  <img src="https://cdn.simpleicons.org/n8n" height="48" alt="n8n" title="n8n" />
+</p>
+
+`Machine Learning` `Redes neuronales recurrentes` `LLMs` `OpenCode`
 
 ### Gestión, herramientas y QA
-![Herramientas](https://skillicons.dev/icons?i=git,github,postman)
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,postman" height="48" alt="Git, GitHub, Postman" />
+  <img src="https://cdn.simpleicons.org/jira" height="48" alt="Jira" title="Jira" />
+  <img src="https://cdn.simpleicons.org/diagramsdotnet" height="48" alt="Draw.io" title="Draw.io" />
+  <img src="https://cdn.simpleicons.org/pytest" height="48" alt="Pytest" title="Pytest" />
+</p>
+
+`Scrum` `xUnit` `Sistemas ERP`
