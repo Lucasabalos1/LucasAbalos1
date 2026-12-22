@@ -1,16 +1,23 @@
-## Hi there 👋
+<h1 data-importer="text" align="left">Hola, soy Lucas Abalos</h1>
 
-<!--
-**Lucasabalos1/LucasAbalos1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+###
 
-Here are some ideas to get you started:
+<p data-importer="text" align="left">Desarrollador Fullstack<br>Técnico Universitario en Informática · Estudiante de Licenciatura en Sistemas</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+###
+
+<h2 data-importer="text" align="left">Sobre mí</h2>
+
+###
+
+<p data-importer="text" align="left">Antes de programar un sistema. quiero entender cómo trabaja el negocio que lo va a usar. De ahí salen mis proyectos: un punto de venta que funciona sin internet, órdenes de reparación que se cargan desde Whatsapp y turnos que se reservan sin que nadie los anote a mano.</p>
+
+###
+
+<h2 data-importer="text" align="left">Proyectos  Destacados</h2>
+
+###
+
+<p data-importer="text" align="left">Sistema POS SaaS (privado) — Punto de venta offline-first con control de caja, inventario y licent, Flask, PostgreSQL y MongoDB.<br>ByteMend — Gestión de órdenes de reparación conectada a un bot de recepción automatizado con n8n e IA. Stack: React, Python, n8n y Gemini API.<br><br>BodyFlow — Plataforma administrativa para gimnasios con acceso a rutinas mediante QR, control de roles con JWT y métricas operativas. Stack: React, TypeScript, Flask y SQLite.<br><br>BookMyStyle — Sistema de reservas y agendas conectado a un bot de Telegram para eliminar la carga manual de turnos. Stack: React, Flask, n8n y Webhooks.<br><br>ApptitudIA — Proyecto final de carrera para automatizar la selección en Recursos Humanos: clasifica postulantes con un árbol de decisión y envía notificaciones por correo. Rol principal en testing funcional y QA, más soporte en frontend. Stack: Python, Scikit-Learn, JavaScript y SQLite3.</p>
+
+###
