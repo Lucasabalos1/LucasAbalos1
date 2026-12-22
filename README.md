@@ -52,5 +52,5 @@
 ## Contacto
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/lucas-abalos-385936259/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-24292F?style=for-the-badge)](https://abalos-lucas-portfolioweb.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-24292F?style=for-the-badge)](https://abalos-lucas-portfolio-web.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abaloslucasgabriel10@gmail.com)
