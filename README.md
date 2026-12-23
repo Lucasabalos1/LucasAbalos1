@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./Banner%20de%20perfil.png" alt="Banner Lucas Ábalos" width="100%" />
+</p>
+
 <h1 data-importer="text" align="left">Hola, soy Lucas Abalos</h1>
 
 ###
